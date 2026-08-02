@@ -1,0 +1,12 @@
+sources:
+  - name: landing
+    database: MYDB
+    schema: MYSCHEMA
+
+    tables:
+      - name: customer
+        identifier: customer
+      - name: student
+        identifier: student
+      - name: employees
+        identifier: employees
